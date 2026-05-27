@@ -1,0 +1,198 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>LiftNation</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="config.css">
+</head>
+<body> 
+  <header class="header" id="inicio"> 
+    <div class="menu container"> 
+      <a href="#inicio" class="logo">LiftNation</a>
+      <input type="checkbox" id="menu">
+      <label for="menu">
+          <img src="imagenes/menu-icono.png" class="menu-icono" alt="Menu">
+      </label>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#rutinas">Rutinas</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="header-content container">
+      <div class="header-txt">
+        <h1>LiftNation</h1>
+        <p>
+          En LiftNation no creemos en las excusas, creemos en el trabajo duro. Te damos las herramientas, las rutinas y el conocimiento que necesitas para romper tus límites, ganar fuerza real y transformar tu físico. El cambio comienza hoy.
+        </p>
+        <a href="#calculadora" class="btn-1">Información</a>
+        <a href="#rutinas" class="btn-1">Rutinas</a>
+      </div>
+    </div>
+  </header> 
+
+  <section class="about">
+    <div class="about-content container">
+      <div class="about-txt">
+        <span>LiftNation</span>
+        <h2>Bienvenido a LiftNation</h2>
+        <hr>
+        <p>
+          LiftNation es el centro digital para atletas que buscan maximizar su rendimiento físico. Aquí fusionamos la ciencia de la hipertrofia muscular con la disciplina del entrenamiento de fuerza.
+        </p>
+        <p>
+          Usa nuestra calculadora avanzada para conocer tu estado de masa corporal actual y selecciona una de nuestras rutinas estructuradas (Full Body, PPL o Weider) diseñadas para romper cualquier estancamiento.
+        </p>
+      </div>
+      <div class="about-img">
+        <img src="imagenes/IMG_6719.png" alt="Sobre Nosotros">
+      </div>
+    </div>
+  </section>
+
+  <section class="Reviews" id="reviews">
+    <span>LiftNation</span>
+    <h2>Reviews</h2>
+    <div class="Reviews-content container">
+      <div class="Reviews-1">
+        <img class="face" src="imagenes/IMG_6708.jpg" alt="Usuario">
+        <h3>Osvaldo Colón</h3>
+        <p>Llevaba meses estancado con mi peso muerto hasta que probé la rutina PPL de la página. El cambio en mi fuerza e hipertrofia ha sido absurdo. ¡Súper recomendada!.</p>
+        <img class="start" src="imagenes/starts.png" alt="Estrellas">
+      </div>
+      <div class="Reviews-1">
+        <img class="face" src="imagenes/IMG_6706.jpg" alt="Usuario">
+        <h3>Nicolas Mercado</h3>
+        <p>La calculadora integrada me ayudó a entender mi composición base para ajustar mis macros de volumen. Una interfaz limpia, directa y con mucha actitud.</p>
+        <img class="start" src="imagenes/starts.png" alt="Estrellas">
+      </div>
+    </div>
+  </section>
+
+  <section class="Rutinas" id="rutinas"> 
+    <span>LiftNation</span>
+    <h2>Nuestras Rutinas</h2>
+    <hr>
+    <div class="Rutinas-content container">
+      <div class="rutinas-1">
+        <h3>Full Body</h3>
+        <span>2-3 dias</span>
+        <p>Ideal para principiantes</p>
+        <p>Recomposición corporal</p>
+        <p>Enfoque en fuerza base</p>
+      </div>
+      <div class="rutinas-1">
+        <h3>PPL</h3>
+        <span>3-6 dias</span>
+        <p>Máxima hipertrofia</p>
+        <p>Volumen o definición</p>
+        <p>Creatina y Proteína</p>
+      </div>
+      <div class="rutinas-1">
+        <h3>Weider</h3>
+        <span>4-5 dias</span>
+        <p>Bombeo muscular extremo</p>
+        <p>Superávit calórico alto</p>
+        <p>Pre-entreno y BCAA's</p>
+      </div>
+    </div>
+  </section> 
+
+  <section class="information">
+    <div class="information-content" id="calculadora">
+      <div class="information-txt">
+        <span>LiftNation</span>
+        <h2>Calcula tu Masa</h2>
+        <hr>
+        <form onsubmit="event.preventDefault(); calculateBMI();">
+          <label for="weight">Peso (kg)</label>
+          <input type="number" id="weight" placeholder="Escriba su peso aquí">
+
+          <label for="height">Altura (cm)</label>
+          <input type="number" id="height" placeholder="Escriba su altura aquí">
+
+          <button type="submit" class="btn-1">Calcular</button>
+          
+          <div id="result"></div>
+        </form>
+      </div>
+      <div class="information-img">
+        <img src="imagenes/IMG_6717.jpg" alt="Calcular Masa">
+      </div>
+    </div>
+    
+    <div class="information-content" id="galeria">
+      <div class="information-img">
+        <img src="imagenes/IMG_6718.jpg" alt="Gimnasio">
+      </div>
+      <div class="information-txt">
+        <span>LiftNation</span>
+        <h2>Galeria</h2>
+        <hr>
+        <div class="Galeria">
+          <img src="imagenes/IMG_6713.jpg" alt="Gym 1">
+          <h3>Dominando el Hip Thrust con barra para máxima activación y potencia en el tren inferior.</h3>
+        </div>
+        <div class="Galeria">
+          <img src="imagenes/IMG_6714.jpg" alt="Gym 2">
+          <h3>Sentadillas profundas controlando la fase excéntrica para construir piernas fuertes.</h3>
+        </div>
+        <div class="Galeria">
+          <img src="imagenes/IMG_6715.jpg" alt="Gym 3">
+          <h3>Press inclinado con mancuernas para priorizar el desarrollo y la fuerza de la zona superior del pectoral.</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="Contact" id="contacto">
+    <div class="contact-content container">
+      <span>LiftNation</span>
+      <h2>Contacto</h2>
+      <hr>
+      <address> 
+        Contáctenos:<br> 
+        <a href="http://www.liftnation.com/" target="_blank" rel="noopener">liftnation link</a><br> 
+        <a href="mailto:liftnationpr@gmail.com">LiftNation email</a> <br> 
+        <a href="tel:+19392784563">Teléfono: +1 939-278-4563</a> 
+      </address> 
+      <br>
+      <small><i>Copyright &copy; 2026 José Santiago</i></small> 
+    </div>
+  </footer> 
+
+  <script>
+    function calculateBMI() {
+        // Get the input values
+        // let weight = document.getElementById("weight").value;
+        let weight = document.getElementById('weight').value;
+
+        // let height = document.getElementById("height").value;
+        let height = document.getElementById('height').value;
+
+        // Convert height from cm to meters
+        // height = height / 100;
+        height = height / 100;
+
+        // Calculate BMI
+        // let bmi = weight / (height * height);
+        let bmi = weight / (height * height);
+
+        // Display the result
+        // let result = document.getElementById("result");
+        let result = document.getElementById('result');
+
+        // result.textContent = "Your BMI is " + bmi.toFixed(2);
+        result.textContent = 'Tu IMC es ' + bmi.toFixed(2);
+    }
+  </script>
+</body> 
+</html>
